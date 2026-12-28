@@ -2,7 +2,7 @@
 
 Regression project that predicts a student's Performance Index from study habits and previous scores, with a Tkinter desktop app and a Streamlit web app.
 
-**[Try it live](https://your-app-link.streamlit.app)**
+**[Try it live](https://student-performance-predictor-spd.streamlit.app)**
 
 ![App screenshot](screenshots/screenshot.png)
 
