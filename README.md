@@ -1,6 +1,8 @@
 # Student Performance Predictor
 
-Regression project that predicts a student's Performance Index from study habits and previous scores, with a Tkinter desktop app.
+Regression project that predicts a student's Performance Index from study habits and previous scores, with a Tkinter desktop app and a Streamlit web app.
+
+**[Try it live](https://your-app-link.streamlit.app)**
 
 ![App screenshot](screenshots/screenshot.png)
 
@@ -45,6 +47,7 @@ Features: Hours Studied, Previous Scores, Extracurricular Activities, Sleep Hour
 | `compare.py` | Model comparison |
 | `visualization.py` | Plots |
 | `simulation.py` | Tkinter app |
+| `app.py` | Streamlit web app |
 
 ## Run it
 
@@ -55,6 +58,7 @@ pip install -r requirements.txt
 python compare.py         # model comparison table
 python visualization.py   # plots
 python simulation.py      # desktop app
+streamlit run app.py      # web app
 ```
 
 ## Limitations
